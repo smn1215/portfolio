@@ -2,7 +2,7 @@
 
 A portfolio that behaves like the work I do: raw, messy data goes in, and cleaned, decision-ready data comes out.
 
-**Live site:** https://your-link.vercel.app
+**Live site:** https://simran-kaur1215portfolio.vercel.app/
 
 ![Portfolio screenshot](screenshot.png)
 
