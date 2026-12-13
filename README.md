@@ -4,7 +4,7 @@ A portfolio that behaves like the work I do: raw, messy data goes in, and cleane
 
 **Live site:** https://your-link.vercel.app
 
-![Portfolio screenshot](assets/screenshot.png)
+![Portfolio screenshot](screenshot.png)
 
 ## Why I built it this way
 My tagline is "turns messy data into decisions", and most portfolios only claim that. I wanted this one to show it. The page is structured like the Bronze → Silver → Gold pipeline from my RideFlow project:
